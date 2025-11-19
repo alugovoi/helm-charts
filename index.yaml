@@ -18,4 +18,22 @@ entries:
     urls:
     - https://github.com/alugovoi/helm-charts/releases/download/aws-standalone-cp-gpu-0.0.2/aws-standalone-cp-gpu-0.0.2.tgz
     version: 0.0.2
-generated: "2025-11-19T12:17:12.671711899Z"
+  aws-standalone-cp-gpu-no-cilium:
+  - annotations:
+      cluster.x-k8s.io/bootstrap-k0sproject-k0smotron: v1beta1
+      cluster.x-k8s.io/control-plane-k0sproject-k0smotron: v1beta1
+      cluster.x-k8s.io/infrastructure-aws: v1beta2
+      cluster.x-k8s.io/provider: infrastructure-aws, control-plane-k0sproject-k0smotron,
+        bootstrap-k0sproject-k0smotron
+    apiVersion: v2
+    appVersion: v1.32.5+k0s.1
+    created: "2025-11-19T13:02:40.612728492Z"
+    description: 'A KCM template to deploy a k0s cluster on AWS with bootstrapped
+      control plane nodes. '
+    digest: 3585736ccdb75fa4c41792c160ee406c2b173f02f86bc4529e5398ab6b283ca5
+    name: aws-standalone-cp-gpu-no-cilium
+    type: application
+    urls:
+    - https://github.com/alugovoi/helm-charts/releases/download/aws-standalone-cp-gpu-no-cilium-1.0.3/aws-standalone-cp-gpu-no-cilium-1.0.3.tgz
+    version: 1.0.3
+generated: "2025-11-19T13:02:40.612791219Z"
